@@ -1,0 +1,59 @@
+Welcome to the Boxoffice-re wiki!
+
+
+# Code Convention 
+1. 내려쓰기 원칙 
+class 내에서 추상화 수준 높은 method부터 낮은 method 순으로 정리
+
+2. 추상화 수준 맞추기
+함수 내에서 사용하는 외부 함수는 추상화 수준이 비슷한 것들끼리 모으기
+
+3. annotation 필수 
+type 및 return 값 작성
+
+4. method 에서는 한 가지 기능만을 원칙으로 하기
+
+5. 중복 코드 X, return 값은 하나만, 인자는 최대 2개 까지만
+위 항목들은 우선 순위 순으로 나열되었음. 만약 해당 원칙들을 꺠야만 한다면 issue에 작성
+
+6. Black foramtter 사용을 원칙으로 함.
+
+7. decorator (보류
+
+
+
+# Branch 정책 
+Extract
+- Data Extract 하는 작업을 할 때 사용함 ex) API로 데이터 가져오기, 크롤링으로 데이터 가져오기
+
+Transform
+- Data 전처리 하는 작업할 때 사용
+
+Model
+- Model 적용과 관련된 작업을 할 때 사용함
+- Model 결과를 S3에 저장하는 것도 포함
+
+Load
+- Model 작업 이 후에 S3에 데이터 저장하는 것, 그 데이터를 ElasticSearch에 적재하는 것 까지
+
+Branch Numbering 정책
+1. 최초의 Branch는 뒤에 1을 붙인다. ex) Extract_1
+2. 다른 사람이 같은 작업을 위한 새로운 Branch를 생성할 때는 그 다음 Numbering을 사용한다. ex) Extract_1, Extract_2
+3. Branch 내부에서 기능을 위해 Branch를 생성할 경우 naming은 다음과 같이 한다. ex) Extract_1.1, Extract_1.2
+
+
+
+# Commit 정책
+- 기능 추가 : ADD-(추가한 Method)-ing (진행중), done(끝)-참고사함
+- 기능 수정 : FIX-(수정한 Method)-ing(진행중), done(끝)-참고사항
+- 기능 삭제 : DELETE-(수정한 Method)-참고사항
+
+*참고사항은 필수가 아님
+
+
+
+# Issue 작성 (보류)
+
+# Log Convention (보류)  
+
+
