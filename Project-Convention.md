@@ -23,23 +23,23 @@ type 및 return 값 작성
 
 
 # Branch 정책 
-Extract
+extract
 - Data Extract 하는 작업을 할 때 사용함 ex) API로 데이터 가져오기, 크롤링으로 데이터 가져오기
 
-Transform
+transform
 - Data 전처리 하는 작업할 때 사용
 
-Model
+model
 - Model 적용과 관련된 작업을 할 때 사용함
 - Model 결과를 S3에 저장하는 것도 포함
 
-Load
+load
 - Model 작업 이 후에 S3에 데이터 저장하는 것, 그 데이터를 ElasticSearch에 적재하는 것 까지
 
 Branch Numbering 정책
-1. 최초의 Branch는 뒤에 1을 붙인다. ex) Extract_1
-2. 다른 사람이 같은 작업을 위한 새로운 Branch를 생성할 때는 그 다음 Numbering을 사용한다. ex) Extract_1, Extract_2
-3. Branch 내부에서 기능을 위해 Branch를 생성할 경우 naming은 다음과 같이 한다. ex) Extract_1.1, Extract_1.2
+1. 최초의 Branch는 뒤에 1을 붙인다. ex) extract_1
+2. 다른 사람이 같은 작업을 위한 새로운 Branch를 생성할 때는 그 다음 Numbering을 사용한다. ex) extract_1, extract_2
+3. Branch 내부에서 기능을 위해 Branch를 생성할 경우 naming은 다음과 같이 한다. ex) extract_1.1, extract_1.2
 
 
 
@@ -67,6 +67,7 @@ Issue 포맷
 
 
 # key 관리
+key git에 보여지는 것 절대절대 금지
 (보안 사항)
 
 
