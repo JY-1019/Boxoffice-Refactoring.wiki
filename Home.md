@@ -70,6 +70,7 @@ Issue 포맷
 (보안 사항)
 
 
-# Log Convention (보류)  
+# Log Convention 
+(보류)  
 
 
