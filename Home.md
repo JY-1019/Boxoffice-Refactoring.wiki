@@ -52,7 +52,13 @@ Branch Numbering 정책
 
 
 
-# Issue 작성 (보류)
+# Issue 작성
+- Issue는 프로젝트를 진행하다가 마주하게 되는 모든 문제 공유 및 기록 용도
+
+Issue 포맷 
+1. 문제 상황
+2. 
+
 
 # Log Convention (보류)  
 
