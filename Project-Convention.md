@@ -3,22 +3,26 @@ Welcome to the Boxoffice-re wiki!
 
 # Code Convention 
 1. 내려쓰기 원칙 
+
 class 내에서 추상화 수준 높은 method부터 낮은 method 순으로 정리
 
 2. 추상화 수준 맞추기
+
 함수 내에서 사용하는 외부 함수는 추상화 수준이 비슷한 것들끼리 모으기
 
 3. annotation 필수 
+
 type 및 return 값 작성
 
 4. method 에서는 한 가지 기능만을 원칙으로 하기
 
 5. 중복 코드 X, return 값은 하나만, 인자는 최대 2개 까지만
+
 위 항목들은 우선 순위 순으로 나열되었음. 만약 해당 원칙들을 꺠야만 한다면 issue에 작성
 
 6. Black foramtter 사용을 원칙으로 함.
 
-7. decorator (보류
+7. decorator (보류)
 
 
 
@@ -57,7 +61,7 @@ Branch Numbering 정책
 직면했던 어려움을 모두 기록하는 것이 중요. 굳이 이런걸? 조금만 있으면 해결될 것 같은데 굳이 Issue? 같은 마인드 금지. 
 
 - Issue는 프로젝트를 진행하다가 마주하게 되는 모든 문제 공유 및 기록 용도
-- assign, label, project 부분은 필수
+- assign, label 부분은 필수
 
 Issue 포맷 
 1. 문제 상황
